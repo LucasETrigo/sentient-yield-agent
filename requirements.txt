@@ -1,0 +1,5 @@
+sentient-agent-framework
+uvicorn
+requests
+sseclient-py
+ulid-py
